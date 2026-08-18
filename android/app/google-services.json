@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "375091186555",
+    "project_id": "biblioteca-32b4f",
+    "storage_bucket": "biblioteca-32b4f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:375091186555:android:668a302767785e2bdb8bde",
+        "android_client_info": {
+          "package_name": "com.example.booksy_app4b"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBsrw2rxIAATvyiMSQJTyKvtUeWTnXK1YQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
